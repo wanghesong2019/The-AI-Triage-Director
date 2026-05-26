@@ -14,7 +14,7 @@ import csv
 # YOUR_BASE_URL = "https://taisure.com/v1" 
 
 # https://platform.deepseek.com/api_keys页面上的Triagegeist-api-key
-YOUR_API_KEY = "sk-fe50e1a1e2bb466597de478fce201f65"
+YOUR_API_KEY = "xxxx"
 YOUR_BASE_URL = "https://api.deepseek.com/v1"
 
 
